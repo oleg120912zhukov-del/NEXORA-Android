@@ -1,0 +1,8 @@
+{
+  "appId": "com.nexora.app",
+  "appName": "NEXORA",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
